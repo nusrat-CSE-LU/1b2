@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My 1 Billion Journey — 30 Duas</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050a18;--c1:#13204a;--c2:#0a1230;--line:#1c2b58;--gold:#a8924f;--gold2:#d9bf7a;--tx:#ece6d4;--mu:#6f7a9c;--ok:#7bd3a4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#050a18}}
+:root[data-theme="dark"]{--bg:#050a18}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;color:var(--tx);font-family:'Cormorant Garamond',Georgia,serif;background:var(--bg);
+background-image:radial-gradient(1px 1px at 15% 12%,#fff6,transparent),radial-gradient(1px 1px at 80% 6%,#fff5,transparent),radial-gradient(1.5px 1.5px at 45% 28%,#d9bf7a77,transparent),radial-gradient(1px 1px at 90% 45%,#fff4,transparent),radial-gradient(1px 1px at 20% 60%,#fff4,transparent),radial-gradient(1px 1px at 70% 80%,#fff4,transparent),radial-gradient(ellipse at 50% 0,#0d1633,var(--bg) 60%);background-attachment:fixed}
+.mono{font-family:'Space Mono',ui-monospace,Menlo,monospace}
+.cap{font-family:'Space Mono',ui-monospace,monospace;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--mu)}
+main{max-width:640px;margin:0 auto;padding:44px 18px 70px}
+header{text-align:center}
+.eyebrow{font-family:'Space Mono',monospace;font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);line-height:1.8}
+h1{font-weight:400;font-size:clamp(2.3rem,9vw,3.3rem);margin:.35em 0 .15em;line-height:1.1;color:var(--tx)}
+.tag{font-style:italic;color:var(--mu);font-size:1.15rem}
+.pill{display:inline-block;margin:22px auto 0;padding:10px 20px;border:1px solid var(--line);border-radius:10px;background:#0a1230aa;font-family:'Space Mono',monospace;font-size:.58rem;letter-spacing:.18em;color:#5d6890;max-width:300px;line-height:1.8;text-transform:uppercase}
+.quote{font-style:italic;color:var(--mu);font-size:1.1rem;margin:36px 0 26px;text-align:center}
+.card{background:linear-gradient(160deg,var(--c1),var(--c2));border:1px solid var(--line);border-radius:22px;padding:22px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:26px 10px;text-align:center}
+.big{font-family:'Space Mono',monospace;font-size:clamp(1.15rem,5.2vw,1.7rem);font-weight:700;color:var(--tx);word-break:break-all}
+.hero .cap{margin-top:8px;display:block}
+.bar{height:6px;background:#ffffff12;border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#8a7236,var(--gold2));border-radius:9px;transition:width .6s}
+.hero .full{grid-column:1/-1;text-align:center}
+.sec{text-align:center;margin-top:52px}
+.sec h2{font-weight:400;font-size:2rem;margin:.3em 0 .6em}
+.glance{padding:10px 18px}
+.glance div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #ffffff0a;font-size:1.05rem;cursor:pointer}
+.glance div:last-child{border:0}
+.glance span:last-child{font-family:'Space Mono',monospace;font-size:.78rem;color:var(--mu)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:0;padding:0;overflow:hidden}
+.tile{padding:26px 10px;text-align:center;border-bottom:1px solid #ffffff0a}
+.tile:nth-child(odd){border-right:1px solid #ffffff0a}
+.tile .big{font-size:clamp(1rem,4.6vw,1.45rem)}
+.tile .big.sm{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:500}
+.tile .cap{display:block;margin-top:8px}
+.search{width:100%;background:#0a1230;border:1px solid var(--line);border-radius:14px;padding:13px 16px;color:var(--tx);font-family:'Space Mono',monospace;font-size:.8rem;margin:6px 0 14px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chip{background:#0a1230;border:1px solid var(--line);border-radius:99px;padding:9px 16px;color:var(--mu);font-family:'Space Mono',monospace;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.chip.on{color:var(--gold2);border-color:var(--gold)}
+select{background:#0a1230;border:1px solid var(--line);border-radius:12px;padding:10px 14px;color:var(--mu);font-family:'Space Mono',monospace;font-size:.72rem;margin-bottom:18px}
+.m{margin-bottom:18px;text-align:left}
+.m h3{font-weight:500;font-size:1.55rem;margin:0 0 4px}
+.m .sub{font-style:italic;color:var(--mu);font-size:.95rem;margin-bottom:12px}
+.num{font-family:'Space Mono',monospace;font-size:1.7rem;font-weight:700;color:var(--tx)}
+.num small{font-size:.78rem;font-weight:400;color:var(--mu)}
+.meta{display:flex;justify-content:space-between;margin:10px 0 16px}
+.upd{display:flex;align-items:center;gap:8px;margin-top:6px}
+.upd .cap{width:48px;line-height:1.4}
+.upd input{flex:1;min-width:0;background:#070d22;border:1px solid var(--line);border-radius:12px;padding:12px;color:var(--tx);font-family:'Space Mono',monospace;font-size:.8rem}
+.save{background:linear-gradient(90deg,#8a7236,var(--gold2));color:#1a1405;border:0;border-radius:12px;padding:12px 16px;font-family:'Space Mono',monospace;font-size:.7rem;font-weight:700;letter-spacing:.1em;cursor:pointer}
+.lnk{background:none;border:0;color:var(--mu);font-family:'Space Mono',monospace;font-size:.62rem;text-decoration:underline;cursor:pointer;padding:0;margin-top:12px}
+.tap{text-align:right;color:var(--mu);font-family:'Space Mono',monospace;font-size:.62rem;margin-top:-14px;cursor:pointer}
+.done{color:var(--ok)}
+.foot{text-align:center;color:var(--mu);font-style:italic;font-size:1.15rem;margin-top:50px}
+.tools{display:flex;gap:10px;justify-content:center;margin-top:30px}
+.modal{position:fixed;inset:0;background:#02050ccc;display:none;align-items:center;justify-content:center;padding:16px;z-index:20}
+.modal.open{display:flex}
+.box{width:100%;max-width:440px;max-height:92vh;overflow:auto;position:relative}
+.x{position:absolute;top:12px;right:16px;background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--mu)}
+.step{display:flex;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid #ffffff0a;color:var(--mu);font-size:1.05rem}
+.step .d{width:10px;height:10px;border-radius:50%;background:#ffffff1f}
+.step.lit{color:var(--tx)}.step.lit .d{background:var(--gold2);box-shadow:0 0 10px var(--gold2)}
+.step .mono{font-size:.72rem;width:44px}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,120px);background:linear-gradient(160deg,var(--c1),var(--c2));border:1px solid var(--gold);border-radius:16px;padding:14px 22px;text-align:center;transition:transform .5s;z-index:30;max-width:90%}
+.toast.show{transform:translate(-50%,0)}
+.toast b{display:block;color:var(--gold2);font-family:'Space Mono',monospace;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="eyebrow">A Cumulative Journey of<br>Remembrance</div>
+  <h1>My 1 Billion Journey</h1>
+  <div class="tag">One recitation at a time. One step closer.</div>
+  <div class="pill">Cumulative journey — not a daily count · update your total whenever you make progress</div>
+</header>
+<div class="quote">“Keep going. Allah sees your effort.”</div>
+
+<section class="card hero">
+  <div><div class="big" id="sTot">0</div><span class="cap">Total Recited</span></div>
+  <div><div class="big" id="sMis"></div><span class="cap">Total Mission</span></div>
+  <div><div class="big" id="sPct">0.00%</div><span class="cap">Overall Progress</span></div>
+  <div><div class="big" id="sRem"></div><span class="cap">Remaining</span></div>
+  <div class="full"><div class="bar"><i id="allBar" style="width:0"></i></div><div class="cap" id="sNote" style="margin-top:12px;font-size:.55rem"></div></div>
+</section>
+
+<section class="sec"><div class="eyebrow">At a Glance</div><h2>Thirty Missions</h2>
+<div class="card glance" id="glance"></div></section>
+
+<section class="sec"><div class="eyebrow">Reflection</div><h2>Journey Statistics</h2>
+<div class="card tiles" id="tiles"></div></section>
+
+<section class="sec"><div class="eyebrow">Individual Paths</div><h2>Every Mission, Every Total</h2>
+<input class="search" id="q" placeholder="Search a dhikr or dua…" aria-label="Search">
+<div class="filters" id="filters" style="justify-content:flex-start"></div>
+<div style="text-align:left"><select id="sort" aria-label="Sort missions">
+<option value="def">Sort: Default order</option><option value="hi">Highest progress</option><option value="lo">Lowest progress</option><option value="az">Alphabetical</option><option value="near">Closest to completion</option><option value="rec">Recently updated</option></select></div>
+<div id="grid"></div></section>
+
+<div class="tools"><button class="chip" id="exp">Export Data</button><button class="chip" id="imp">Import Data</button><input type="file" id="file" accept="application/json" hidden></div>
+<p class="foot">May Allah accept every recitation, every sincere intention, and every moment spent remembering Him.</p>
+<p class="cap" style="text-align:center;text-transform:none;letter-spacing:.05em">Kept privately in this browser · nothing leaves your device</p>
+</main>
+
+<div class="modal" id="modal"><div class="card box">
+  <button class="x" id="close" aria-label="Close">✕</button>
+  <div class="cap">Individual Mission</div>
+  <h3 id="mName" style="font-weight:500;font-size:1.8rem;margin:6px 0 2px"></h3>
+  <div class="num" id="mVal" style="margin:10px 0"></div>
+  <div class="bar"><i id="mBar" style="width:0"></i></div>
+  <div class="cap" id="mPct" style="margin:10px 0 14px"></div>
+  <div id="mSteps"></div>
+</div></div>
+<div class="toast" id="toast"><b id="tT"></b><span id="tS" style="font-style:italic;color:var(--mu)"></span></div>
+
+<script>
+var GOAL=1e9;
+var M=[
+["Sayyidul Istighfar","The master supplication for seeking forgiveness"],
+["Ayatul Kursi","The Throne Verse · Surah Al-Baqarah 2:255"],
+["The 4 Quls","Al-Kafirun · Al-Ikhlas · Al-Falaq · An-Nas"],
+["Last 2 Verses of Surah Al-Baqarah","Amanar-Rasul · 2:285–286"],
+["Dua for Muslims & Mu’mins","Supplication for all believers"],
+["Dua for Easy Marriage","Asking Allah to make marriage easy"],
+["Dua to Be Successful","Asking Allah for success"],
+["Dua for the Afterlife","Asking Allah for the best of the Hereafter"],
+["Dua for Allah’s Love","Asking for the love of Allah"],
+["Dua for Longing to Meet Allah","Asking for yearning to meet Him"],
+["La ilaha illallahu wahdahu…","Tawhid dhikr, then Subhanallah · Alhamdulillah · La ilaha illallah · Allahu Akbar"],
+["Subhanallahi wa bihamdihi","Subhanallahil-‘Azim"],
+["Dua for Noor","Asking Allah for light"],
+["Ya Hayyu ya Qayyum","Bi rahmatika astaghith, aslih li sha’ni kullahu, wa la takilni ila nafsi tarfata ‘ayn"],
+["Hasbiyallahu la ilaha illa Huwa","‘Alayhi tawakkaltu, wa Huwa Rabbul-‘Arshil-‘Azim"],
+["Rabbana la tuzigh qulubana","Ba’da idh hadaytana wa hab lana min ladunka rahmah, innaka antal Wahhab"],
+["Last 3 Verses of Surah Al-Hashr","59:22–24"],
+["First 10 Verses of Surah Al-Kahf","18:1–10"],
+["Last 10 Verses of Surah Al-Kahf","18:101–110"],
+["Surah Al-Mulk","Chapter 67 · The Sovereignty"],
+["Salawat of Sayyidina Ali","Salawat upon the Prophet ﷺ"],
+["Salawat of Ali al-Qadr","Salawat upon the Prophet ﷺ"],
+["Ya Muqallibal-Qulub","اللَّهُمَّ يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قُلُوبَنَا عَلَى دِينِكَ"],
+["Allahumma rahmataka arju","Fala takilni ila nafsi tarfata ‘aynin wa-aslih li sha’ni kullahu, la ilaha illa ant"],
+["Rabbi ishrah li sadri","Wa yassir li amri, wahlul ‘uqdatan min lisani, yafqahu qawli"],
+["Allahumma inni as’aluka bi-anni ash-hadu","An-naka Anta-llahu la ilaha illa Anta-l-Ahadu-s-Samad, alladhi lam yalid, wa lam yulad…"],
+["Dua of Adam (AS)","The prayer of Prophet Adam (AS)"],
+["Allahumma inni a’udhu bika min jahdil-bala","Wa darakish-shaga, wa su’il-gada, wa shamatatil-a’da"],
+["Dua of Ayyub (AS)","The prayer of Prophet Ayyub (AS)"],
+["Dua for the Impossible","Asking Allah for what seems impossible"]
+].map(function(a,i){return{id:i,name:a[0],sub:a[1]}});
+
+var KEY="oneBillion20.v1",S={vals:{},ts:{}},filter="all",cur=null,pend=null,tt=0;
+try{var raw=localStorage.getItem(KEY);if(raw){S=JSON.parse(raw)}}catch(e){}
+S.vals=S.vals||{};S.ts=S.ts||{};
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function v(i){return Math.min(GOAL,Math.max(0,S.vals[i]||0))}
+function f(n){return Math.round(n).toLocaleString("en-US")}
+function p(n){return (n/GOAL*100).toFixed(2)+"%"}
+function $(id){return document.getElementById(id)}
+function st(i){var x=v(i);return x>=GOAL?"done":x>=GOAL*.75?"near":x>0?"prog":"new"}
+function toast(a,b){$("tT").textContent=a;$("tS").textContent=b;$("toast").classList.add("show");clearTimeout(tt);tt=setTimeout(function(){$("toast").classList.remove("show")},3800)}
+
+function render(){
+  var tot=0,done=0,top=null;M.forEach(function(m){var x=v(m.id);tot+=x;if(x>=GOAL)done++;if(x>0&&(!top||x>v(top.id)))top=m});
+  var all=GOAL*M.length,n=M.length;
+  $("sTot").textContent=f(tot);$("sMis").textContent=f(all);$("sPct").textContent=(tot/all*100).toFixed(2)+"%";$("sRem").textContent=f(all-tot);
+  $("allBar").style.width=Math.min(100,tot/all*100)+"%";
+  $("sNote").textContent=n+" missions × 1,000,000,000 recitations = "+f(all)+" total";
+  $("glance").innerHTML=M.map(function(m){return '<div data-i="'+m.id+'"><span>'+m.name+'</span><span>'+p(v(m.id))+'</span></div>'}).join("");
+  var tn=top?top.name:"—";
+  $("tiles").innerHTML=
+   '<div class="tile"><div class="big">'+f(tot)+'</div><span class="cap">Total Recited</span></div>'+
+   '<div class="tile"><div class="big">'+f(all-tot)+'</div><span class="cap">Remaining</span></div>'+
+   '<div class="tile"><div class="big">'+(tot/all*100).toFixed(2)+'%</div><span class="cap">Overall</span></div>'+
+   '<div class="tile"><div class="big">'+done+' / '+n+'</div><span class="cap">Missions Completed</span></div>'+
+   '<div class="tile"><div class="big sm">'+tn+'</div><span class="cap">Closest to 1 Billion</span></div>'+
+   '<div class="tile"><div class="big sm">'+tn+'</div><span class="cap">Most Progress</span></div>'+
+   '<div class="tile" style="border-bottom:0"><div class="big">'+n+'</div><span class="cap">Total Missions</span></div><div class="tile" style="background:#ffffff06;border-bottom:0"></div>';
+  var q=$("q").value.trim().toLowerCase(),s=$("sort").value;
+  var list=M.filter(function(m){return(filter==="all"||st(m.id)===filter)&&(!q||(m.name+" "+m.sub).toLowerCase().indexOf(q)>-1)});
+  list.sort(function(a,b){
+    if(s==="hi")return v(b.id)-v(a.id);if(s==="lo")return v(a.id)-v(b.id);
+    if(s==="az")return a.name.localeCompare(b.name);
+    if(s==="near")return (v(a.id)>=GOAL)-(v(b.id)>=GOAL)||v(b.id)-v(a.id);
+    if(s==="rec")return (S.ts[b.id]||0)-(S.ts[a.id]||0);return a.id-b.id});
+  $("grid").innerHTML=list.length?list.map(function(m){var x=v(m.id);
+    return '<div class="card m" data-i="'+m.id+'"><h3>'+m.name+'</h3><div class="sub">'+m.sub+'</div>'+
+    '<div class="num'+(x>=GOAL?' done':'')+'">'+f(x)+' <small>/ 1,000,000,000</small></div>'+
+    '<div class="bar" style="margin-top:12px"><i style="width:'+(x/GOAL*100)+'%"></i></div>'+
+    '<div class="meta cap"><span>'+p(x)+' complete</span><span>'+f(GOAL-x)+' remaining</span></div>'+
+    '<div class="upd"><span class="cap">Update total</span><input type="number" min="0" inputmode="numeric" placeholder="e.g. 125450000" data-in="'+m.id+'"><button class="save" data-save="'+m.id+'">SAVE</button></div>'+
+    '<button class="lnk" data-reset="'+m.id+'">'+(pend===m.id?'Tap again to confirm — erases this total':'Reset this mission…')+'</button>'+
+    '<div class="tap" data-open="'+m.id+'">Tap card to view mountain →</div></div>'}).join(""):'<div class="cap" style="padding:20px">No missions here yet.</div>';
+  $("filters").innerHTML=[["all","All"],["prog","In Progress"],["near","Nearly Complete"],["done","Completed"]].map(function(a){return '<button class="chip'+(filter===a[0]?' on':'')+'" data-f="'+a[0]+'">'+a[1]+'</button>'}).join("");
+}
+function openM(i){cur=i;var x=v(i);$("mName").textContent=M[i].name;$("mVal").innerHTML=f(x)+' <small>/ 1,000,000,000</small>';
+  $("mBar").style.width=(x/GOAL*100)+"%";$("mPct").textContent=p(x)+" complete";
+  var h="";for(var k=100;k>=10;k-=10){h+='<div class="step'+(x>=GOAL*k/100?' lit':'')+'"><span class="d"></span><span class="mono">'+k+'%</span><span>'+f(GOAL*k/100)+'</span></div>'}
+  $("mSteps").innerHTML=h;$("modal").classList.add("open")}
+
+document.addEventListener("click",function(e){
+  var t=e.target,b;
+  if(b=t.closest("[data-save]")){var i=+b.dataset.save,inp=document.querySelector('[data-in="'+i+'"]'),n=Math.floor(parseFloat(inp.value));
+    if(isNaN(n)||n<0)return;var old=v(i);S.vals[i]=Math.min(GOAL,n);S.ts[i]=Date.now();save();pend=null;
+    var a=Math.floor(old/GOAL*10),c=Math.floor(v(i)/GOAL*10);render();
+    if(c>a&&c>0)toast(c*10+"% Complete","You’re "+f(v(i))+" recitations into this mission.");return}
+  if(b=t.closest("[data-reset]")){var j=+b.dataset.reset;if(pend!==j){pend=j;render();return}
+    S.vals[j]=0;delete S.ts[j];save();pend=null;render();return}
+  if(t.closest("input"))return;
+  if(b=t.closest("[data-f]")){filter=b.dataset.f;render();return}
+  if(b=t.closest("#glance [data-i]")){var g=document.querySelector('#grid [data-i="'+b.dataset.i+'"]');if(g)g.scrollIntoView({behavior:"smooth",block:"center"});else openM(+b.dataset.i);return}
+  if(b=t.closest(".m")){openM(+b.dataset.i)}
+});
+$("q").addEventListener("input",render);$("sort").addEventListener("change",render);
+$("close").onclick=function(){$("modal").classList.remove("open")};
+$("modal").addEventListener("click",function(e){if(e.target===$("modal"))$("modal").classList.remove("open")});
+$("exp").onclick=function(){var b=new Blob([JSON.stringify(S)],{type:"application/json"});var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="my-1-billion-journey.json";a.click()};
+$("imp").onclick=function(){$("file").click()};
+$("file").onchange=function(){var r=new FileReader();r.onload=function(){try{var d=JSON.parse(r.result);if(d&&d.vals){S={vals:d.vals,ts:d.ts||{}};save();render()}}catch(e){}};if(this.files[0])r.readAsText(this.files[0])};
+render();
+</script>
+</body>
+</html>
